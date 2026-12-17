@@ -6,5 +6,9 @@ exclude = ["/Users/stefannuxoll/.config/mise/config.local.toml"]
 "~/.ssh/personal.pub" = { mode = "track" }
 
 [tools]
+kubectl = "latest"
 mas = "latest"
 mise-completions-sync = "latest"
+
+[settings.skills]
+auto_sync = true
