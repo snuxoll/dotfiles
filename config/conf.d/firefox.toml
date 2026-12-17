@@ -16,6 +16,7 @@ default_area = "navbar"
 installation_mode = "force_installed"
 install_url = "https://addons.mozilla.org/firefox/downloads/latest/uBlock0@raymondhill.net/latest.xpi"
 private_browsing = true
+default_area = "navbar"
 
 # "Run on sites with restrictions" has no ExtensionSettings key; Firefox keeps it in this pref.
 [bootstrap.settings.macos.defaults."org.mozilla.firefox".Preferences."extensions.quarantineIgnoredByUser.{d634138d-c276-4fc8-924b-40a0ea21d284}"]
