@@ -8,6 +8,7 @@ command_line_tools = true
 "brew-cask:1password" = "latest"
 "brew-cask:tailscale-app" = "latest"
 "brew-cask:affinity" = "latest"
+"brew-cask:jetbrains-toolbox" = "latest"
 "mas:1569813296" = "latest"   # 1Password for Safari
 "mas:524141863" = "latest"    # Jump Desktop
 "mas:1437130425" = "latest"   # Jolt of Caffeine
