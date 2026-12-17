@@ -3,3 +3,6 @@ exclude = ["/Users/stefannuxoll/.config/mise/config.local.toml"]
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
+
+[tools]
+mas = "latest"
