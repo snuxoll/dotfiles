@@ -9,5 +9,5 @@ backend = "github:alltuner/mise-completions-sync"
 [hooks]
 postinstall = "misecompsync --quiet"
 
-[bootstrap.ssh.config."*"]
+[bootstrap.ssh.config.all]
 identity_agent = "1password"
