@@ -3,6 +3,8 @@ exclude = ["/Users/stefannuxoll/.config/mise/config.local.toml"]
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
+"~/.ssh/personal.pub" = { mode = "track" }
 
 [tools]
 mas = "latest"
+mise-completions-sync = "latest"

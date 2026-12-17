@@ -6,11 +6,20 @@
       "autosave": true,
       "encrypt": false,
       "variants": []
+    },
+    {
+      "path": "home/.ssh/personal.pub",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
     }
   ],
   "exclude": [
     "/Users/stefannuxoll/.config/mise/config.local.toml"
   ],
   "recipients": [],
-  "permissions": {}
+  "permissions": {
+    "home/.ssh": 448,
+    "home/.ssh/personal.pub": 384
+  }
 }

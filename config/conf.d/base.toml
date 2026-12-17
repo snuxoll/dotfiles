@@ -1,4 +1,10 @@
+[tool_alias.mise-completions-sync]
+backend = "github:alltuner/mise-completions-sync"
+
 [bootstrap.packages]
 "brew-cask:1password" = "latest"
 "brew-cask:firefox" = "latest"
 "mas:1569813296" = "latest"
+
+[hooks]
+postinstall = "misecompsync --quiet"
