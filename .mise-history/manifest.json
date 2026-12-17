@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "enrollment": [
+    {
+      "path": "config",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    }
+  ],
+  "exclude": [
+    "/Users/stefannuxoll/.config/mise/config.local.toml"
+  ],
+  "recipients": [],
+  "permissions": {}
+}
