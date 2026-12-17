@@ -1,6 +1,9 @@
 [tool_alias.mise-completions-sync]
 backend = "github:alltuner/mise-completions-sync"
 
+[bootstrap.macos]
+command_line_tools = true
+
 [bootstrap.packages]
 "brew-cask:1password" = "latest"
 "mas:1569813296" = "latest"

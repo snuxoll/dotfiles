@@ -4,6 +4,7 @@ exclude = ["/Users/stefannuxoll/.config/mise/config.local.toml"]
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
 "~/.gitconfig" = { mode = "track" }
+"~/.local/bin/bootstrap-mac" = { mode = "track" }
 "~/.ssh/personal.pub" = { mode = "track" }
 
 [tools]
