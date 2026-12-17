@@ -1,2 +1,4 @@
+[tools]
+claude = "latest"
 [bootstrap.packages]
 "brew-cask:claude-duet" = "latest"

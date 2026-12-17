@@ -1,6 +1,6 @@
 [bootstrap.repos]
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
-
+"~/.local/omz-plugins" = { url = "https://github.com/snuxoll/omz-plugins.git" }
 [dotfiles]
 "~/.zshrc/omz" = { source = ".zshrc/omz", template = "tera" }
 
