@@ -1,5 +1,9 @@
 # Dock settings. Pinned apps (`apps`) are left out on purpose: they're pinned by hand.
 [bootstrap.settings.macos.dock]
 orientation = "left"
-tilesize = 45
 show_recents = false
+
+# The Dock stores its icon size as a real number and rewrites an integer
+# straight back, so the named `tilesize` key would always show as drift.
+[bootstrap.settings.macos.defaults."com.apple.dock"]
+tilesize = 45.0
