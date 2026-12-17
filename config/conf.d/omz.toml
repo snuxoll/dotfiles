@@ -1,2 +1,13 @@
 [bootstrap.repos]
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git" }
+
+[dotfiles]
+"~/.zshrc/omz" = { source = ".zshrc/omz", template = "tera" }
+
+[vars.zsh_theme]
+default = "robbyrussell"
+prompt = "oh-my-zsh theme to use"
+
+[vars.omz_plugins]
+default = ""
+prompt = "oh-my-zsh plugins to enable"
