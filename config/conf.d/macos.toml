@@ -1,0 +1,5 @@
+# Dock settings. Pinned apps (`apps`) are left out on purpose: they're pinned by hand.
+[bootstrap.settings.macos.dock]
+orientation = "left"
+tilesize = 45
+show_recents = false
