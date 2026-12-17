@@ -10,6 +10,7 @@ command_line_tools = true
 "mas:1569813296" = "latest"   # 1Password for Safari
 "mas:524141863" = "latest"    # Jump Desktop
 "mas:1437130425" = "latest"   # Jolt of Caffeine
+"mas:1303222628" = "latest"   # Paprika Recipe Manager
 
 [hooks]
 postinstall = "misecompsync --quiet"
