@@ -1,0 +1,16 @@
+# Touch ID for sudo. /etc/pam.d/sudo_local survives macOS updates, unlike
+# /etc/pam.d/sudo, and sudo includes it before its other auth modules.
+[bootstrap.hooks.pre-packages]
+description = "Enable Touch ID for sudo"
+run = '''
+f=/etc/pam.d/sudo_local
+if [ "$(uname -s)" != Darwin ]; then
+  :
+elif grep -Eq '^[[:space:]]*auth[[:space:]]+sufficient[[:space:]]+pam_tid\.so' "$f" 2>/dev/null; then
+  echo "Touch ID for sudo is already enabled"
+elif [ -f "$f" ]; then
+  echo 'auth       sufficient     pam_tid.so' | sudo tee -a "$f" >/dev/null
+else
+  sed -E 's/^#[[:space:]]*(auth[[:space:]]+sufficient[[:space:]]+pam_tid\.so)/\1/' /etc/pam.d/sudo_local.template | sudo tee "$f" >/dev/null
+fi
+'''
