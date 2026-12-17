@@ -3,6 +3,7 @@ exclude = ["/Users/stefannuxoll/.config/mise/config.local.toml"]
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
+"~/.gitconfig" = { mode = "track" }
 "~/.ssh/personal.pub" = { mode = "track" }
 
 [tools]

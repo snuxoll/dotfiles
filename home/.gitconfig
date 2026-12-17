@@ -1,0 +1,8 @@
+[user]
+	name = Stefan Nuxoll
+	email = stefan@nuxoll.me
+
+[core]
+	sshCommand = "ssh -i ~/.ssh/personal.pub"
+[url "git@github.com:"]
+	insteadOf = https://github.com/
