@@ -1,3 +1,6 @@
+[bootstrap.packages]
+"brew-cask:firefox" = "latest"
+
 # Firefox enterprise policies, read from the user's org.mozilla.firefox defaults domain.
 # Check them in Firefox at about:policies after restarting it.
 [bootstrap.settings.macos.defaults."org.mozilla.firefox"]
