@@ -3,7 +3,7 @@
 "~/.local/omz-plugins" = { url = "https://github.com/snuxoll/omz-plugins.git" }
 [dotfiles]
 "~/.zshrc/omz" = { source = ".zshrc/omz", template = "tera" }
-
+"~/.oh-my-zsh/custom/plugins/mise-completions" = { source = "~/.local/omz-plugins/mise-completions", mode = "symlink" }
 [vars.zsh_theme]
 default = "robbyrussell"
 prompt = "oh-my-zsh theme to use"
