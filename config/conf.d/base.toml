@@ -6,7 +6,8 @@ command_line_tools = true
 
 [bootstrap.packages]
 "brew-cask:1password" = "latest"
-"mas:1569813296" = "latest"
+"mas:1569813296" = "latest"   # 1Password for Safari
+"mas:524141863" = "latest"    # Jump Desktop
 
 [hooks]
 postinstall = "misecompsync --quiet"
