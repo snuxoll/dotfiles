@@ -1,0 +1,14 @@
+[bootstrap.directories."~/Projects"]
+os = "macos"
+
+# The </> folder symbol. This is the attribute Finder's Customize Folder writes
+# (undocumented), plus the "has custom icon" flag Finder needs to show it.
+# Both commands rewrite the same values, so it's safe on every bootstrap.
+[bootstrap.hooks.final]
+description = "Set the Projects folder symbol"
+run = '''
+if [ "$(uname -s)" = Darwin ]; then
+  xattr -w 'com.apple.icon.folder#S' '{"sym":"chevron.left.forwardslash.chevron.right"}' "$HOME/Projects"
+  SetFile -a C "$HOME/Projects"
+fi
+'''
