@@ -3,6 +3,9 @@
 orientation = "left"
 show_recents = false
 
+[bootstrap.settings.macos.finder]
+preferred_view_style = "icon"
+
 # The Dock stores its icon size as a real number and rewrites an integer
 # straight back, so the named `tilesize` key would always show as drift.
 [bootstrap.settings.macos.defaults."com.apple.dock"]
